@@ -1,65 +1,23 @@
-# 🎮 Jump Mario
+# Jump Mario
 
-## 📝 Sobre o Projeto
+Mini-jogo de navegador feito para praticar animações CSS, eventos em JavaScript e detecção simples de colisão. O personagem pula sobre canos e abóboras enquanto o cenário se move.
 
-Este é um jogo inspirado no clássico Super Mario Bros, desenvolvido com tecnologias web modernas. O jogo apresenta uma mecânica simples e divertida onde o Mario deve pular sobre obstáculos em um cenário que se move continuamente.
+![Banner que aparece na tela inicial de Jump Mario](assets/2x1_SuperMarioHub.jpg)
 
-## 🚀 Funcionalidades
+*Arte usada na abertura; não é captura da partida.*
 
-- **Sistema de Pulo**: Mario pode pular para desviar dos obstáculos
-- **Obstáculos Dinâmicos**: Canos e abóboras se movem em direção ao jogador
-- **Cenário em Movimento**: Background com rolagem infinita
-- **Nuvens Animadas**: Elementos decorativos que se movem no céu
-- **Design Responsivo**: Adaptação para diferentes tamanhos de tela:
-  - Celular (modo retrato e paisagem)
-  - Tablet (modo retrato e paisagem)
-  - Desktop
+## Como jogar
 
-## 🛠️ Tecnologias Utilizadas
+Abra [`index.html`](index.html) e clique em **Start Game**. A partida começa ao abrir [`game.html`](game.html). Use uma tecla ou toque na tela para pular. Ao colidir, aparece a imagem de fim de jogo; recarregue a página para tentar novamente.
 
-- **HTML5**: Estruturação do jogo
-- **CSS3**:
-  - Animações usando `@keyframes`
-  - Media Queries para responsividade
-  - Posicionamento com CSS absoluto
-- **JavaScript**: Lógica do jogo e interações
-- **Assets**: Sprites e imagens do Mario, obstáculos e cenário
+## Como foi feito
 
-## 🎯 Como Jogar
+- **HTML:** páginas separadas para abertura e partida.
+- [**CSS**](styles.css): animações de pulo, cenário, nuvens e obstáculos com `@keyframes`, além de ajustes para dimensões e orientações diferentes.
+- [**JavaScript**](script.js): eventos de teclado e toque, temporizadores e comparação da posição do personagem com os obstáculos.
 
-1. Abra o arquivo `game.html` em seu navegador
-2. Clique no botão de início para começar
-3. Use qualquer tecla para fazer o Mario pular
-4. Desvie dos obstáculos (canos e abóboras) para continuar jogando
-5. O jogo termina se o Mario colidir com algum obstáculo
+É um protótipo local, sem placar, fases ou backend. O script também tenta conectar uma área de toque que não existe no HTML; isso gera um erro no console depois de já registrar os controles gerais de teclado e toque.
 
-## 💻 Compatibilidade
+## Créditos
 
-O jogo é compatível com os principais navegadores modernos e possui design responsivo para:
-
-- 📱 Smartphones (retrato e paisagem)
-- 📱 Tablets (retrato e paisagem)
-- 🖥️ Desktops e notebooks
-
-## 🎨 Design
-
-- Interface limpa e intuitiva
-- Elementos visuais clássicos do universo Mario Bros
-- Animações suaves para melhor experiência do usuário
-- Adaptação visual para diferentes dispositivos
-
-## 🔄 Atualizações Futuras
-
-- Sistema de pontuação
-- Diferentes níveis de dificuldade
-- Novos obstáculos
-- Efeitos sonoros
-- Power-ups
-
-## 📄 Licença
-
-Este projeto está sob a licença incluída no arquivo LICENSE.
-
----
-
-Desenvolvido com 🎮 e ❤️
+Exercício de fã, não oficial. Personagens e artes do universo Mario são de seus respectivos titulares. Consulte a [licença do código](LICENSE).
