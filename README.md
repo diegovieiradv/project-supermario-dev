@@ -6,6 +6,8 @@ Mini-jogo de navegador feito para praticar animações CSS, eventos em JavaScrip
 
 *Arte usada na abertura; não é captura da partida.*
 
+[Abrir a demonstração no GitHub Pages](https://diegovieiradv.github.io/project-supermario-dev/)
+
 ## Como jogar
 
 Abra [`index.html`](index.html) e clique em **Start Game**. A partida começa ao abrir [`game.html`](game.html). Use uma tecla ou toque na tela para pular. Ao colidir, aparece a imagem de fim de jogo; recarregue a página para tentar novamente.
